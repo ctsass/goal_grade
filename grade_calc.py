@@ -2,8 +2,6 @@ import streamlit as st
 import math
 import pandas as pd
 
-st.dataframe(df, width="stretch", hide_index=True)
-
 st.set_page_config(
     page_title="Goal Grade Calculation", 
     )
