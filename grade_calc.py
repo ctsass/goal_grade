@@ -2,12 +2,6 @@ import streamlit as st
 import math
 import pandas as pd
 
-df = pd.DataFrame({
-    "Product": ["Laptop", "Mouse", "Keyboard"],
-    "Price": [1200, 25, 75],
-    "In Stock": [True, True, False]
-})
-
 st.dataframe(df, width="stretch", hide_index=True)
 
 st.set_page_config(
