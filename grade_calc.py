@@ -6,6 +6,20 @@ st.set_page_config(
     page_title="Goal Grade Calculation", 
     )
 
+confusion_matrix = pd.DataFrame(
+    {
+        "Predicted Cat": [85, 3, 2, 1],
+        "Predicted Dog": [2, 78, 4, 0],
+        "Predicted Bird": [1, 5, 72, 3],
+        "Predicted Fish": [0, 2, 1, 89],
+    },
+    index=["Actual Cat", "Actual Dog", "Actual Bird", "Actual Fish"],
+)
+st.table(
+    confusion_matrix,
+    alt="Confusion matrix of predicted vs actual species",
+)
+
 t1 = st.number_input('Input your Test 1 grade', format='%g', step=0.1)
 
 t2 = st.number_input('Input your Test 2 grade', format='%g', step=0.1)
