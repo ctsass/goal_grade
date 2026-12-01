@@ -1,6 +1,7 @@
+import pandas as pd
 import streamlit as st
 import math
-import pandas as pd
+
 
 st.set_page_config(
     page_title="Goal Grade Calculation", 
