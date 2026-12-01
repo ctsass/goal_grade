@@ -18,7 +18,6 @@ confusion_matrix = pd.DataFrame(
 )
 st.table(
     confusion_matrix,
-    alt="Confusion matrix of predicted vs actual species",
 )
 
 t1 = st.number_input('Input your Test 1 grade', format='%g', step=0.1)
