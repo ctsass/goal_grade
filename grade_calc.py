@@ -44,7 +44,7 @@ if exam > 100:
 elif exam < 0:
     st.warning(f'You would have a course grade of {goal_letter} even if you did not take the final exam.')
 else:
-    st.info(f'You need to make {exam} on the final exam in order to earn {goal_letter} for the course.')
+    st.info(f'You need to make {exam} on the final exam in order to earn a grade of {goal_letter} for the course.')
 
 # grade_no_drop = 0.1*cp + 0.18*q + 0.18*t1 + 0.18*t2 + 0.18*t3 + 0.18*exam
 
